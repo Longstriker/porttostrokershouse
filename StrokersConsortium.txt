@@ -1,6 +1,6 @@
 ## Title: StrokersConsortium
 ## Author: @Longstriker
-## APIVersion: 101048 101049
+## APIVersion: 101049 101050
 ## Version: 1.2.0
 ## SavedVariables: StrokersConsortiumSavedVariables
 
